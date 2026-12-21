@@ -1,6 +1,6 @@
 # Halo, saya Dani Lingga Nugraha 👋
 
-Builder dari Bandung Barat, Indonesia. Saya membangun **bot toko Telegram, website, dan agen AI** untuk usaha kecil lewat **ZaviLink** — dari katalog dan pembayaran QRIS sampai pengiriman otomatis.
+Builder dari Indonesia. Saya membangun **bot toko Telegram, website, dan agen AI** untuk usaha kecil lewat **ZaviLink** — dari katalog dan pembayaran QRIS sampai pengiriman otomatis.
 
 ## Yang saya kerjakan
 
